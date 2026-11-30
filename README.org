@@ -1,0 +1,5 @@
+#+ATTR_ORG: :width 100%
+[[file:images/image1.png]]
+
+#+ATTR_ORG: :width 100%
+[[file:images/image2.png]]
