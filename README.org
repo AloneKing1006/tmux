@@ -1,5 +1,7 @@
-#+ATTR_ORG: :width 100%
-[[file:images/image1.png]]
+#+BEGIN_EXPORT html
+<img src="images/image1.png" width="100%">
+#+END_EXPORT
 
-#+ATTR_ORG: :width 100%
-[[file:images/image2.png]]
+#+BEGIN_EXPORT html
+<img src="images/image2.png" width="100%">
+#+END_EXPORT
